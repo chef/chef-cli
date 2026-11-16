@@ -1,26 +1,24 @@
 <!-- usage documentation: https://expeditor.chef.io/docs/reference/changelog/#common-changelog -->
-<!-- latest_release 6.1.42 -->
-## [v6.1.42](https://github.com/chef/chef-cli/tree/v6.1.42) (2026-11-11)
-
-#### Merged Pull Requests
-- Updated the Notice file [#357](https://github.com/chef/chef-cli/pull/357) ([ashiqueps](https://github.com/ashiqueps))
+<!-- latest_release -->
 <!-- latest_release -->
 
-<!-- release_rollup since=6.1.34 -->
-### Changes not yet released to rubygems.org
-
-#### Merged Pull Requests
-- Updated the Notice file [#357](https://github.com/chef/chef-cli/pull/357) ([ashiqueps](https://github.com/ashiqueps)) <!-- 6.1.42 -->
-- Fix Windows habitat test pipeline: install hab from stable channel [#355](https://github.com/chef/chef-cli/pull/355) ([nikhil2611](https://github.com/nikhil2611)) <!-- 6.1.41 -->
-- Update logger requirement from &lt; 1.6 to &lt; 1.8 [#353](https://github.com/chef/chef-cli/pull/353) ([dependabot[bot]](https://github.com/dependabot[bot])) <!-- 6.1.40 -->
-- Update rspec requirement from =3.12.0 to 3.13.2 [#352](https://github.com/chef/chef-cli/pull/352) ([dependabot[bot]](https://github.com/dependabot[bot])) <!-- 6.1.39 -->
-- CHEF-34005: Auto-configure Chef Premium RubyGem server as gem source [#349](https://github.com/chef/chef-cli/pull/349) ([sanghinitin](https://github.com/sanghinitin)) <!-- 6.1.38 -->
-- CHEF-37329: add Linux ARM Habitat validation in Expeditor pipeline [#347](https://github.com/chef/chef-cli/pull/347) ([sanjain-progress](https://github.com/sanjain-progress)) <!-- 6.1.37 -->
-- CHEF-34003: Support ~/.chef/ruby/&lt;version&gt;/gems for Habitat gem persistence [#343](https://github.com/chef/chef-cli/pull/343) ([sanghinitin](https://github.com/sanghinitin)) <!-- 6.1.36 -->
-- CHEF-34733: Add Habitat plan for macOS aarch64-darwin platform [#345](https://github.com/chef/chef-cli/pull/345) ([sanghinitin](https://github.com/sanghinitin)) <!-- 6.1.35 -->
+<!-- release_rollup -->
 <!-- release_rollup -->
 
 <!-- latest_stable_release -->
+## [v6.1.42](https://github.com/chef/chef-cli/tree/v6.1.42) (2026-11-16)
+
+#### Merged Pull Requests
+- CHEF-34733: Add Habitat plan for macOS aarch64-darwin platform [#345](https://github.com/chef/chef-cli/pull/345) ([sanghinitin](https://github.com/sanghinitin))
+- CHEF-34003: Support ~/.chef/ruby/&lt;version&gt;/gems for Habitat gem persistence [#343](https://github.com/chef/chef-cli/pull/343) ([sanghinitin](https://github.com/sanghinitin))
+- CHEF-37329: add Linux ARM Habitat validation in Expeditor pipeline [#347](https://github.com/chef/chef-cli/pull/347) ([sanjain-progress](https://github.com/sanjain-progress))
+- CHEF-34005: Auto-configure Chef Premium RubyGem server as gem source [#349](https://github.com/chef/chef-cli/pull/349) ([sanghinitin](https://github.com/sanghinitin))
+- Update rspec requirement from =3.12.0 to 3.13.2 [#352](https://github.com/chef/chef-cli/pull/352) ([dependabot[bot]](https://github.com/dependabot[bot]))
+- Update logger requirement from &lt; 1.6 to &lt; 1.8 [#353](https://github.com/chef/chef-cli/pull/353) ([dependabot[bot]](https://github.com/dependabot[bot]))
+- Fix Windows habitat test pipeline: install hab from stable channel [#355](https://github.com/chef/chef-cli/pull/355) ([nikhil2611](https://github.com/nikhil2611))
+- Updated the Notice file [#357](https://github.com/chef/chef-cli/pull/357) ([ashiqueps](https://github.com/ashiqueps))
+<!-- latest_stable_release -->
+
 ## [v6.1.34](https://github.com/chef/chef-cli/tree/v6.1.34) (2026-06-18)
 
 #### Merged Pull Requests
@@ -29,7 +27,6 @@
 - CHEF-34831: Security scan packaging fixes and dependency updates [#342](https://github.com/chef/chef-cli/pull/342) ([nikhil2611](https://github.com/nikhil2611))
 - CHEF-35087 - Use appbundler in hab packaging and install latest Habitat in Windows test [#341](https://github.com/chef/chef-cli/pull/341) ([nikhil2611](https://github.com/nikhil2611))
 - CHEF-34832 - Updated NOTICE for upcoming chef-cli v6.1.33 release [#344](https://github.com/chef/chef-cli/pull/344) ([nikhil2611](https://github.com/nikhil2611))
-<!-- latest_stable_release -->
 
 ## [v6.1.29](https://github.com/chef/chef-cli/tree/v6.1.29) (2026-03-24)
 
